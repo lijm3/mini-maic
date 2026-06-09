@@ -1,7 +1,14 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
+import 'katex/dist/katex.min.css';
 
-// Mirrors OpenMAIC's app/layout.tsx (minus theming/i18n/fonts providers).
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+  viewportFit: 'cover',
+};
+
 export const metadata: Metadata = {
   title: 'Mini-MAIC',
   description:
